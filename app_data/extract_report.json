@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-20T20:30:21+00:00",
+  "run_at": "2026-11-23T16:14:28+00:00",
   "start": "2023-01",
   "end": "2026-11",
   "errors": {},
@@ -34,22 +34,38 @@
         "GREENLINK_FLOW"
       ]
     },
-    "months": {},
-    "missing_months": [
-      "2026-11"
-    ]
+    "months": {
+      "2026-10": 1490,
+      "2026-11": 96
+    }
   },
   "carbon_national": {
-    "months": {},
+    "months": {
+      "2026-10": 1488,
+      "2026-11": 1089
+    },
     "days_refetched": {}
   },
   "generation_mix": {
-    "months": {},
+    "months": {
+      "2026-10": 1488,
+      "2026-11": 1089
+    },
     "days_refetched": {}
   },
   "carbon_regional": {
-    "months": {},
+    "months": {
+      "2026-10": 26784,
+      "2026-11": 19602
+    },
     "days_refetched": {}
+  },
+  "weather": {
+    "months": {
+      "2026-10": 6696,
+      "2026-11": 3672
+    },
+    "end_date": "2026-11-17"
   },
   "bank_holidays": {
     "rows": 280,
