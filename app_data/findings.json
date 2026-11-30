@@ -1,9 +1,9 @@
 {
   "coverage": {
     "first_date": "2023-01-01",
-    "last_date": "2026-11-02",
-    "half_hours": 67296,
-    "days": 1402
+    "last_date": "2026-11-09",
+    "half_hours": 67632,
+    "days": 1409
   },
   "clock_change_days": [
     {
@@ -73,9 +73,9 @@
     },
     {
       "year": 2026,
-      "avg_daily_peak_mw": 31961.0,
+      "avg_daily_peak_mw": 32118.0,
       "max_peak_mw": 47382.0,
-      "demand_twh": 186.1
+      "demand_twh": 191.3
     }
   ],
   "season_peak": [
@@ -85,7 +85,7 @@
     },
     {
       "season": "Autumn",
-      "avg_daily_peak_mw": 33571.0
+      "avg_daily_peak_mw": 33681.0
     },
     {
       "season": "Spring",
@@ -99,11 +99,11 @@
   "weekday_vs_weekend": [
     {
       "non_working_day": false,
-      "avg_gwh": 647.3
+      "avg_gwh": 647.8
     },
     {
       "non_working_day": true,
-      "avg_gwh": 570.6
+      "avg_gwh": 571.2
     }
   ],
   "weekend_drop_pct": 11.8,
@@ -163,20 +163,20 @@
     },
     {
       "year": 2026,
-      "avg_intensity": 122.0,
-      "avg_wind_solar_pct": 40.3,
-      "avg_gas_pct": 24.6
+      "avg_intensity": 124.0,
+      "avg_wind_solar_pct": 39.8,
+      "avg_gas_pct": 25.2
     }
   ],
   "intensity_by_wind_solar_band": [
     {
       "wind_solar_band": "<20%",
-      "half_hours": 12078,
-      "avg_intensity": 209.0
+      "half_hours": 12274,
+      "avg_intensity": 210.0
     },
     {
       "wind_solar_band": "20-50%",
-      "half_hours": 37893,
+      "half_hours": 38033,
       "avg_intensity": 138.0
     },
     {
@@ -190,122 +190,122 @@
     {
       "season": "Autumn",
       "local_hour": 0,
-      "avg_intensity": 114.0
+      "avg_intensity": 116.0
     },
     {
       "season": "Autumn",
       "local_hour": 1,
-      "avg_intensity": 112.0
+      "avg_intensity": 114.0
     },
     {
       "season": "Autumn",
       "local_hour": 2,
-      "avg_intensity": 111.0
+      "avg_intensity": 112.0
     },
     {
       "season": "Autumn",
       "local_hour": 3,
-      "avg_intensity": 111.0
+      "avg_intensity": 113.0
     },
     {
       "season": "Autumn",
       "local_hour": 4,
-      "avg_intensity": 115.0
+      "avg_intensity": 117.0
     },
     {
       "season": "Autumn",
       "local_hour": 5,
-      "avg_intensity": 129.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 6,
-      "avg_intensity": 146.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 7,
-      "avg_intensity": 150.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 8,
-      "avg_intensity": 146.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 9,
-      "avg_intensity": 138.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 10,
       "avg_intensity": 130.0
     },
     {
       "season": "Autumn",
-      "local_hour": 11,
-      "avg_intensity": 126.0
+      "local_hour": 6,
+      "avg_intensity": 147.0
     },
     {
       "season": "Autumn",
-      "local_hour": 12,
-      "avg_intensity": 125.0
+      "local_hour": 7,
+      "avg_intensity": 152.0
     },
     {
       "season": "Autumn",
-      "local_hour": 13,
-      "avg_intensity": 126.0
+      "local_hour": 8,
+      "avg_intensity": 147.0
     },
     {
       "season": "Autumn",
-      "local_hour": 14,
+      "local_hour": 9,
+      "avg_intensity": 139.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 10,
       "avg_intensity": 132.0
     },
     {
       "season": "Autumn",
-      "local_hour": 15,
-      "avg_intensity": 143.0
+      "local_hour": 11,
+      "avg_intensity": 127.0
     },
     {
       "season": "Autumn",
-      "local_hour": 16,
-      "avg_intensity": 157.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 17,
-      "avg_intensity": 167.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 18,
-      "avg_intensity": 170.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 19,
-      "avg_intensity": 166.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 20,
-      "avg_intensity": 156.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 21,
-      "avg_intensity": 143.0
-    },
-    {
-      "season": "Autumn",
-      "local_hour": 22,
+      "local_hour": 12,
       "avg_intensity": 126.0
     },
     {
       "season": "Autumn",
+      "local_hour": 13,
+      "avg_intensity": 128.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 14,
+      "avg_intensity": 134.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 15,
+      "avg_intensity": 145.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 16,
+      "avg_intensity": 159.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 17,
+      "avg_intensity": 168.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 18,
+      "avg_intensity": 171.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 19,
+      "avg_intensity": 167.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 20,
+      "avg_intensity": 158.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 21,
+      "avg_intensity": 144.0
+    },
+    {
+      "season": "Autumn",
+      "local_hour": 22,
+      "avg_intensity": 128.0
+    },
+    {
+      "season": "Autumn",
       "local_hour": 23,
-      "avg_intensity": 116.0
+      "avg_intensity": 119.0
     },
     {
       "season": "Spring",
@@ -671,9 +671,9 @@
   "best_hours_by_season": {
     "Autumn": {
       "cleanest_hour": 2,
-      "cleanest": 111.0,
+      "cleanest": 112.0,
       "dirtiest_hour": 18,
-      "dirtiest": 170.0
+      "dirtiest": 171.0
     },
     "Spring": {
       "cleanest_hour": 13,
@@ -699,96 +699,96 @@
       "region_name": "South Scotland",
       "avg_intensity": 13.0,
       "avg_zero_carbon_pct": 93.4,
-      "avg_wind_pct": 62.3
+      "avg_wind_pct": 62.5
     },
     {
       "region_name": "North East England",
       "avg_intensity": 24.0,
-      "avg_zero_carbon_pct": 48.6,
-      "avg_wind_pct": 27.2
+      "avg_zero_carbon_pct": 49.0,
+      "avg_wind_pct": 27.5
     },
     {
       "region_name": "North Scotland",
-      "avg_intensity": 27.0,
+      "avg_intensity": 26.0,
       "avg_zero_carbon_pct": 92.7,
-      "avg_wind_pct": 89.4
+      "avg_wind_pct": 89.5
     },
     {
       "region_name": "North West England",
       "avg_intensity": 47.0,
-      "avg_zero_carbon_pct": 77.8,
-      "avg_wind_pct": 38.0
+      "avg_zero_carbon_pct": 78.0,
+      "avg_wind_pct": 38.2
     },
     {
       "region_name": "North Wales & Merseyside",
       "avg_intensity": 80.0,
       "avg_zero_carbon_pct": 75.9,
-      "avg_wind_pct": 50.8
+      "avg_wind_pct": 50.9
     },
     {
       "region_name": "East England",
       "avg_intensity": 122.0,
-      "avg_zero_carbon_pct": 65.4,
+      "avg_zero_carbon_pct": 65.2,
       "avg_wind_pct": 34.7
     },
     {
       "region_name": "West Midlands",
       "avg_intensity": 122.0,
-      "avg_zero_carbon_pct": 61.0,
-      "avg_wind_pct": 36.1
+      "avg_zero_carbon_pct": 61.1,
+      "avg_wind_pct": 36.3
     },
     {
       "region_name": "Yorkshire",
       "avg_intensity": 128.0,
-      "avg_zero_carbon_pct": 36.9,
-      "avg_wind_pct": 30.4
+      "avg_zero_carbon_pct": 37.1,
+      "avg_wind_pct": 30.6
     },
     {
       "region_name": "London",
       "avg_intensity": 144.0,
-      "avg_zero_carbon_pct": 39.5,
-      "avg_wind_pct": 24.1
+      "avg_zero_carbon_pct": 39.6,
+      "avg_wind_pct": 24.2
     },
     {
       "region_name": "South East England",
       "avg_intensity": 159.0,
-      "avg_zero_carbon_pct": 24.3,
-      "avg_wind_pct": 17.3
+      "avg_zero_carbon_pct": 24.4,
+      "avg_wind_pct": 17.4
     },
     {
       "region_name": "South England",
-      "avg_intensity": 180.0,
-      "avg_zero_carbon_pct": 28.9,
-      "avg_wind_pct": 15.1
+      "avg_intensity": 181.0,
+      "avg_zero_carbon_pct": 29.0,
+      "avg_wind_pct": 15.2
     },
     {
       "region_name": "East Midlands",
       "avg_intensity": 183.0,
       "avg_zero_carbon_pct": 39.4,
-      "avg_wind_pct": 28.2
+      "avg_wind_pct": 28.3
     },
     {
       "region_name": "South West England",
-      "avg_intensity": 238.0,
-      "avg_zero_carbon_pct": 33.7,
+      "avg_intensity": 239.0,
+      "avg_zero_carbon_pct": 33.5,
       "avg_wind_pct": 12.8
     },
     {
       "region_name": "South Wales",
-      "avg_intensity": 256.0,
-      "avg_zero_carbon_pct": 33.9,
-      "avg_wind_pct": 22.8
+      "avg_intensity": 257.0,
+      "avg_zero_carbon_pct": 33.7,
+      "avg_wind_pct": 22.7
     }
   ],
   "regional_period": [
     "2025-01-01",
-    "2026-11-23"
+    "2026-11-30"
   ],
   "corr_daily_demand_temperature": -0.815,
-  "corr_interconnector_imports": 0.799,
+  "corr_interconnector_imports": 0.8,
   "data_quality": {
-    "raw_demand_rows": 67296,
-    "staged_demand_rows": 67296,
+    "raw_demand_rows": 67632,
+    "staged_demand_rows": 67632,
     "repeated_rows_removed": 0,
     "unparsed_dates": 0,
     "forecast_rows_excluded": 0,
@@ -803,7 +803,7 @@
       },
       {
         "format": "YYYY-MM-DD",
-        "rows": 32208
+        "rows": 32544
       }
     ],
     "half_hours_missing_intensity": 127,
