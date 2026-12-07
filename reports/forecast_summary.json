@@ -2,7 +2,7 @@
   "target": "peak_demand_mw",
   "train_days": 904,
   "validation_days": 184,
-  "test_days": 313,
+  "test_days": 320,
   "train_period": [
     "2023-01-09",
     "2025-06-30"
@@ -13,31 +13,31 @@
   ],
   "test_period": [
     "2026-01-01",
-    "2026-11-09"
+    "2026-11-16"
   ],
   "selection_rule": "lowest validation MAE",
   "chosen_model": "ridge",
   "chosen_test": {
     "model": "ridge",
     "split": "test",
-    "days": 313,
-    "mae_mw": 868.43,
-    "mape_pct": 2.76,
-    "rmse_mw": 1077.05,
-    "bias_mw": -124.55
+    "days": 320,
+    "mae_mw": 866.52,
+    "mape_pct": 2.75,
+    "rmse_mw": 1075.71,
+    "bias_mw": -134.41
   },
   "naive_last_week_test": {
     "model": "naive_last_week",
     "split": "test",
-    "days": 313,
-    "mae_mw": 1771.42,
-    "mape_pct": 5.45,
-    "rmse_mw": 2365.01,
-    "bias_mw": -63.92
+    "days": 320,
+    "mae_mw": 1777.81,
+    "mape_pct": 5.44,
+    "rmse_mw": 2361.87,
+    "bias_mw": -107.67
   },
-  "mae_improvement_vs_last_week_mw": 903.0,
+  "mae_improvement_vs_last_week_mw": 911.3,
   "mae_improvement_95ci_mw": [
-    726.3,
-    1087.8
+    733.9,
+    1084.9
   ]
 }

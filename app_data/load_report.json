@@ -1,11 +1,11 @@
 {
-  "loaded_at": "2026-11-30T17:12:32",
+  "loaded_at": "2026-12-07T17:20:19",
   "rows": {
-    "neso_demand": 67632,
-    "carbon_national": 68505,
-    "generation_mix": 68495,
-    "carbon_regional": 603234,
-    "weather_hourly": 307584,
+    "neso_demand": 67968,
+    "carbon_national": 68841,
+    "generation_mix": 68831,
+    "carbon_regional": 609282,
+    "weather_hourly": 309096,
     "bank_holidays": 253
   }
 }
